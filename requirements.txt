@@ -1,0 +1,19 @@
+# Core data science stack
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook environment
+jupyterlab
+notebook
+ipykernel
+
+# Utilities
+openpyxl
